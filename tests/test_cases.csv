@@ -1,0 +1,4 @@
+Test Resume,Expected Top Role,Actual Top Role,Comments
+Resume A,Data Analyst,Data Analyst,Matched 7/7 skills accurately (85.1%); ranked #1
+Resume B,Machine Learning Engineer,Machine Learning Engineer,Matched 6/7 skills (77.3%); ranked #1 and generated Week 1 roadmap for scikit-learn
+Resume C,NLP Engineer,NLP Engineer,Matched 5/6 skills (70.1%); ranked #1 and generated Week 1 roadmap for text classification
